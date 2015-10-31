@@ -13,3 +13,5 @@ Example: let's say ticks are emitted at 1s, 2s, 3s, 4s, and 10s. Instead of mapp
 
 This mostly-linear (but maybe not smooth) progress should then drive the animation progression.
 The animation must be constantly moving (to show the game did not freeze), and support "event" progresses to trigger new actions. For example, pulsating shapes that emerge from the background according to the progress.
+
+Bonus: natural transition from the end of the loading screen to the initial game screen.
