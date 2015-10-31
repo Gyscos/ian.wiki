@@ -1,0 +1,1 @@
+Input is routed from the event loop the the input system, whose main purpose is to apply user configuration.
