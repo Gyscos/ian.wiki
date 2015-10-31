@@ -18,7 +18,7 @@ The game should at least support these input schemes:
 
 ### Mouse/Keyboard
 
-The mouse aims and fire, the keyboard moves and 
+The mouse aims and fire, the keyboard moves and fires.
 
 ### Gamepad
 
