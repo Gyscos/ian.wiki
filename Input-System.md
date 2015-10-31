@@ -9,7 +9,7 @@ Input configuration is done outside of the game, maybe with a small GUI tool.
 
 ### Ship input (per player)
 * Ship movement (2 axis OR 4 buttons)
-* Ship orientation (2 axis OR mouse)
+* Ship orientation (?) (2 axis OR mouse) (To be decided: should the orientation be controllable?)
 * Weapon fire (primary, secondary, special)
 
 ## Goal
