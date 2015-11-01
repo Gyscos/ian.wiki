@@ -1,6 +1,6 @@
 IAN aims to be free of loading screen and option menus, so the number of different views is relatively limited.
 
-### Initial loading screen
+### [[Initial loading screen]]
 
 Seen just after starting the game. No input response.
 Consists of two parts:
