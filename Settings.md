@@ -1,7 +1,8 @@
 The configuration file(s) directory should be determined from multiple options in this order:
 * CLI options
 * Compile-time constant
-  * Defaults to `XDG_CONFIG_HOME`, or `$HOME/.config/ian` if not set.
+  * Defaults to `XDG_CONFIG_HOME/ian`, or `$HOME/.config/ian` if not set.
+
 It will include:
 
 * **Graphics options**: screen size
