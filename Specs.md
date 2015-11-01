@@ -1,5 +1,3 @@
-# Specs
-
 ## Guaranteed
 
 * Transparently support hi-dpi monitors.
