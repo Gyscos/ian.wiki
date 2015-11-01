@@ -4,8 +4,8 @@ IAN aims to be free of loading screen and option menus, so the number of differe
 
 Seen just after starting the game. No input response.
 Consists of two parts:
-* Extremely simple, no-assets screen while assets for the actual loading screen are loaded. Probably a simple (and smooth!) black-to-white transition
-* Animated loadscreen
+* Birth: extremely simple, no-assets screen while assets for the actual loading screen are loaded. Probably a simple (and smooth!) black-to-white transition
+* Loading: animated loadscreen
 
 The goal is to keep constant framerate during loading screen.
 
