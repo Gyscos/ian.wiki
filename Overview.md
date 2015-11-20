@@ -13,9 +13,11 @@ The goal is to keep constant framerate during loading screen.
 
 Seen just after initial loading screen. Allows the player to choose game mode.
 
-### Main Game view
+### Level view view
 
 Seen while playing. Input are user-configured.
+
+A level view is given one level. A level is a sequence of zones. A zone is a background, and a list of events. An event is often an enemy spawn.
 
 ### Shop menu (?)
 
